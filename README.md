@@ -7,7 +7,7 @@
 ⚡ **Availability:** Immediate (no notice period) · Open to `CDI (Statut Cadre)` in France, and `CDI / CDD / Freelance` across France & Europe
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aritra--mondal--ds.github.io-6366f1?style=for-the-badge&logo=githubpages&logoColor=white)](https://aritra-mondal-ds.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aritra_Mondal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aritra-mondal-66702021/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aritra_Mondal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aritra-mondal-ds/)
 [![Email](https://img.shields.io/badge/Email-aritramondal100%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aritramondal100@gmail.com)
 
 ---
@@ -55,7 +55,7 @@
 * **BSc (Hons) Computer Security** — Northumbria University, Newcastle (`2017 – 2020`)
 * **Advanced Diploma in IT** (`Apr 2016 – Jan 2017`) & **Diploma in IT** (`Apr 2015 – Jan 2016`) — MDIS, Singapore
 * **FLE (Français Langue Étrangère):** Le Club des Langues (`Nov 2026 – Present`) · ASSOFAC / France Travail, Grasse (`Mar 2026 – Jul 2026`)
-* **Certifications:** `Fortinet NSE 1-3` (Certified, May–June 2026) · `CEH v10` (`#ECC904251`) · `Neo4j Certified Professional` (2024) · `AWS Solutions Architect – Associate` (*In Preparation, Target 2027*)
+* **Certifications:** `Fortinet NSE 1-3` (Certified, May–June 2026) · `CEH v10` (`#ECC9820153647`, 2019–2022) · `Neo4j Certified Professional` (2024) · `AWS Solutions Architect – Associate` (*In Preparation, Target 2027*)
 * **Languages:** English (`C2 / Native`) · French (`B1/B2 Professional Operational — active FLE`) · Spanish (`A2`) · Hindi & Bengali (`Native`)
 
 ---
