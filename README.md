@@ -29,10 +29,10 @@
 
 | Project | Domain | Core Stack | Repo / Scope |
 | :--- | :--- | :--- | :--- |
-| **French Security & Compliance RAG Assistant (ANSSI / CNIL)** | GenAI & Hybrid RAG | `Docker Compose`, `FastAPI`, `PostgreSQL`, `pgvector`, `BM25`, `RRF` | [Portfolio Details](https://aritra-mondal-ds.github.io/#projects) |
+| **French Security & Compliance RAG Assistant (ANSSI / CNIL)** | GenAI & Hybrid RAG | `Docker Compose`, `FastAPI`, `PostgreSQL`, `pgvector`, `BM25`, `RRF` | [Explore Project](https://aritra-mondal-ds.github.io/#projects) |
 | **Alpha Research Platform & MT5 Execution Gateway** | Quant ML & Deep RL | `Python`, `CCXT`, `yfinance`, `MT5`, `XGBoost`, `LSTM`, `LightGBM`, `PPO`, `MLflow` | [`alpha-research-platform`](https://github.com/aritra-mondal-ds/alpha-research-platform) · [`mt5-execution-gateway`](https://github.com/aritra-mondal-ds/mt5-execution-gateway) |
-| **Autonomous Multi-Agent Recruiter Swarm** | Local Agentic AI | `Python`, `Ollama`, `Local Embeddings`, `LaTeX` | [Portfolio Details](https://aritra-mondal-ds.github.io/#projects) |
-| **Book Rating Prediction & RecSys Ranking Pipeline** | Applied ML (DSTI MSc) | `Python`, `LightGBM`, `CatBoost`, `Scikit-learn`, `Optuna` | [Portfolio Details](https://aritra-mondal-ds.github.io/#projects) |
+| **Autonomous Multi-Agent Recruiter Swarm** | Local Agentic AI | `Python`, `Ollama`, `Local Embeddings`, `LaTeX` | [swarm-job-apply](https://github.com/aritra-mondal-ds/swarm-job-apply) |
+| **Book Rating Prediction & RecSys Ranking Pipeline** | Applied ML (DSTI MSc) | `Python`, `LightGBM`, `CatBoost`, `Scikit-learn`, `Optuna` | [Explore Project](https://aritra-mondal-ds.github.io/#projects) |
 | **SNORT Network IDS & Telemetry Optimization** | Cybersecurity (BSc Thesis) | `SNORT IDS`, `TCP/IP`, `UDP`, `ICMP`, `Wireshark`, `Nessus` | `30,000`-word SOHO thesis (`approx. -20%` false positives) |
 
 ---
